@@ -1,22 +1,15 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Task 1 - Double Array Values</title>
-</head>
+<html>
+    <head>
+        <title> Double Values </title>
+    </head>
 <body>
-  <h2>Task 1: Double Values (1 to 10)</h2>
-  <p><strong>Original Array:</strong> <span id="original"></span></p>
-  <p><strong>Doubled Array:</strong> <span id="result"></span></p>
+    <script>
+        let numbers = [1,2,3,4,5,6,7,8,9,10];
 
-  <script>
-    const numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
-    const n1 = numbers.map(a => a * 2);
+        let n1 = numbers.map(a => a * 2);
 
-    document.getElementById("original").textContent = numbers.join(", ");
-    document.getElementById("result").textContent = n1.join(", ");
-    console.log("Task 1 (Doubled):", n1);
-  </script>
+        document.write("Original Array: " + numbers + "<br><br>");
+        document.write("Doubled Values: " + n1);
+    </script>
 </body>
 </html>
