@@ -1,0 +1,26 @@
+<html>
+<head>
+    <title> CSS Variable </title>
+    <style>
+        .container {
+            --box-color: lightGREEN;
+            --box-size: 120px;
+        }
+
+        .box {
+            width: var (--box-size);
+            height: var (--box-size);
+            background-color: var (--box-color);
+            text-align: center;
+            line-height: 120 px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h3>CSS Variable</h3>
+    <div class="container">
+        <div class="box">FSFE</div>
+    </div>
+</body>
+</html>

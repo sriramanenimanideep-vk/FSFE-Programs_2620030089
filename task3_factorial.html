@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 3 - Factorial of n</title>
+</head>
+<body>
+  <h2>Task 3: Factorial of n</h2>
+  <label for="nInput">Enter n: </label>
+  <input type="number" id="nInput" value="5" min="0">
+  <button onclick="calculateFactorial()">Calculate</button>
+
+  <p><strong>Array:</strong> <span id="arrayDisplay"></span></p>
+  <p><strong>Factorial:</strong> <span id="result"></span></p>
+
+  <script>
+    function calculateFactorial() {
+      const n = parseInt(document.getElementById("nInput").value) || 0;
+      const numbers = Array.from({ length: n }, (_, i) => i + 1);
+      const factorial = numbers.reduce((acc, a) => acc * a, 1);
+
+      document.getElementById("arrayDisplay").textContent = numbers.length ? numbers.join(", ") : "[]";
+      document.getElementById("result").textContent = factorial;
+      console.log("Task 3 (Factorial):", factorial);
+    }
+
+    calculateFactorial();
+  </script>
+</body>
+</html>

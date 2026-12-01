@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="description" content="Event registration portal">
+    <title>Event Registration Form</title>
+
+    <style>
+        form {
+            border: 2px solid black;
+            border-radius: 12px;
+            padding: 20px;
+            height: 300px;
+            width: 300px;
+            margin: auto;
+        }
+
+        input[type="submit"] {
+    display: block;
+    margin: auto;
+    background-color: blue;
+    color: white;
+    padding: 10px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 6px;
+}
+    </style>
+</head>
+
+<body>
+
+<form>
+    <h1>Event registration</h1>
+    NAME: <input type="text" name="Name" required>
+    <br><br>
+
+    GENDER:<br><br>
+    <input type="radio" name="gender" value="Male" required> Male <br><br>
+    <input type="radio" name="gender" value="Female"> Female
+
+    <br><br>
+
+    EVENT:
+    <select name="event">
+        <option>Seminar</option>
+        <option>Sports</option>
+        <option>Movie</option>
+    </select>
+
+    <br><br>
+
+    <input type="submit" value="Register">
+</form>
+
+</body>
+</html>

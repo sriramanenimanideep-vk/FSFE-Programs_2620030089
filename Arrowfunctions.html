@@ -1,0 +1,25 @@
+<!-- Arrow Functions (( ) => { }) example-->
+<body>
+    <script>
+    function add(a, b){ //normal function
+        var c=a+b;
+        return c;
+    }
+    let p = Number(prompt("Enter first value: "));
+    let q = Number(prompt("Enter second value: "));
+    document.write("Normal Function Sum of " + p + " and " + q + " is " + add(p, q) + "<br><br>");
+
+    const add1 = (a, b) => { //arrow function with two parameters
+        return a + b;
+    };
+    document.write("Arrow Function Sum of " + p + " and " + q + " is " + add1(p, q) + "<br><br>");
+
+    const add2 = (a) => { //arrow function with one parameter
+        return a * a;
+    };
+    document.write("Arrow Function Square of " + p + " is " + add2(p) + "<br><br>");
+
+    const add3 = (x) => x * x; //arrow function with one parameter and one statement
+    document.write("Arrow Function Square of " + p + " is " + add3(p) + "<br><br>");
+    </script>
+</body>
